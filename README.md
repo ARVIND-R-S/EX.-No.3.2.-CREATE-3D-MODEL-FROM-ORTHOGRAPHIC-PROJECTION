@@ -42,6 +42,7 @@ To create a 3D model from given orthographic projection.
 ![image](https://user-images.githubusercontent.com/113594316/198823540-38a1b79a-1f68-4876-add9-adf59b98b386.png)
 
 ## OUTPUT:
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/871af15d-3ae7-4fd7-a4f3-5629dc61d788" />
 
 ## RESULT:
 Thus, 3D model is created from orthographic projection.
